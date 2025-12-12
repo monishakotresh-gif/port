@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Smooth fade + slide for whole page */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 200vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(186, 220, 241);
+    padding: 20px;
+    animation: fadeSlide 1s ease-in-out;
+}
+
+@keyframes fadeSlide {
+    0%{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1{
+    color: black;
+    align-content: center;
+}
+
+/* Title Zoom Animation */
+header h1{
+    text-align: center;
+    animation: zoomIn 0.8s ease-in-out;
+}
+
+@keyframes zoomIn {
+    0%{
+        transform: scale(0.7);
+        opacity: 0;
+    }
+    100%{
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Profile Card Floating Animation */
+.profile-card{
+    background: whitesmoke;
+    list-style: none;
+    padding: 24px;
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px gray;
+    text-align: center;
+    animation: floatUp 1.2s ease-in-out;
+}
+
+@keyframes floatUp {
+    0%{
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Profile Picture Smooth Pop */
+.photo {
+    width: 150px;      
+    height: 150px;     
+    object-fit: cover;  
+    border-radius: 50%; 
+    align-items: center;
+    border: 5px solid rgb(99, 203, 237);
+    animation: popIn 1s ease-in-out;
+}
+
+@keyframes popIn {
+    0%{
+        transform: scale(0.3);
+        opacity: 0;
+    }
+    100%{
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Skills Pills Animation */
+.skills{
+    list-style: none;
+    margin-top: 10px;
+    color: #555;
+    margin: 6px auto;
+    padding: 8px 15px;
+    width: fit-content;
+    background-color: rgb(186, 220, 241);
+    border-radius: 20px;
+    animation: fadeIn 1.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Button hover animation */
+.bt1, .bt2{
+    border: 2px solid rgb(186, 220, 241);
+    background-color: rgb(186, 220, 241);
+    border-radius: 8px;
+    padding: 5px 10px;
+    transition: 0.3s ease;
+}
+
+.bt1:hover, .bt2:hover{
+    color: blue;
+    transform: scale(1.05);
+}
+
+/* About text fade-in */
+.about, .Meta{
+    color: #555;
+    animation: fadeIn 1.4s ease;
+}
